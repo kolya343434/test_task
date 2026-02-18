@@ -1,0 +1,6 @@
+python-docx
+pandas
+openpyxl
+PyPDF2
+rarfile
+py7zr

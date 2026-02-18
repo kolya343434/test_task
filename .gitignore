@@ -26,3 +26,9 @@ _tmp/
 # OS
 Thumbs.db
 .DS_Store
+
+# Task 2 generated artifacts
+task 2/storage/*
+!task 2/storage/.gitkeep
+task 2/data.csv
+task 2/documents.db
